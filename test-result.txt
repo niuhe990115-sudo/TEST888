@@ -1,0 +1,231 @@
+﻿
+馃И 寮€濮嬫祴璇?Excel 瑙ｆ瀽...
+
+
+============================================================
+娴嬭瘯锛氳〃鏍?锛堟爣鍑嗘牸寮忥級
+============================================================
+
+馃搵 Headers: [
+  '澶栭儴缂栫爜',   '鍙戜欢浜哄鍚?,
+  '鍙戜欢浜虹數璇?, '鍙戜欢浜哄湴鍧€',
+  '鏀朵欢浜哄鍚?, '鏀朵欢浜虹數璇?,
+  '鏀朵欢浜哄湴鍧€', '閲嶉噺(kg)',
+  '浠舵暟',       '娓╁眰',
+  '澶囨敞'
+]
+
+馃椇锔?Mapping: {
+  external_code: '澶栭儴缂栫爜',
+  sender_name: '鍙戜欢浜哄鍚?,
+  receiver_name: '鏀朵欢浜哄鍚?,
+  weight: '閲嶉噺(kg)',
+  quantity: '浠舵暟',
+  temperature_zone: '娓╁眰',
+  remark: '澶囨敞'
+}
+
+鉂?鏈槧灏勭殑瀛楁: [
+  'sender_phone',
+  'sender_address',
+  'receiver_phone',
+  'receiver_address'
+]
+
+ 绗竴琛屾暟鎹В鏋愮粨鏋?
+  external_code: ORD-2024-001
+  sender_name: 寮犱笁
+  sender_phone: 
+  sender_address: 
+  receiver_name: 鏉庡洓
+  receiver_phone: 
+  receiver_address: 
+  weight: 5.2
+  quantity: 2
+  temperature_zone: 甯告俯
+  remark: 鏄撶鍝?
+鉂?绌哄€煎瓧娈? [
+  'sender_phone',
+  'sender_address',
+  'receiver_phone',
+  'receiver_address'
+]
+
+============================================================
+娴嬭瘯锛氳〃鏍?锛堢畝鍖栨牸寮忥級
+============================================================
+
+馃搵 Headers: [
+  '澶栭儴璁㈠崟鍙?, '鍙戣揣浜?,
+  '鍙戣揣鐢佃瘽',   '鍙戣揣鍦板潃',
+  '鏀惰揣浜?,     '鏀惰揣鐢佃瘽',
+  '鏀惰揣鍦板潃',   '閲嶉噺(kg)',
+  '鏁伴噺',       '娓╁害瑕佹眰',
+  '闄勮█'
+]
+
+馃椇锔?Mapping: {
+  external_code: '澶栭儴璁㈠崟鍙?,
+  sender_name: '鍙戣揣浜?,
+  sender_phone: '鍙戣揣鐢佃瘽',
+  sender_address: '鍙戣揣鍦板潃',
+  receiver_name: '鏀惰揣浜?,
+  receiver_phone: '鏀惰揣鐢佃瘽',
+  receiver_address: '鏀惰揣鍦板潃',
+  weight: '閲嶉噺(kg)',
+  quantity: '鏁伴噺',
+  temperature_zone: '娓╁害瑕佹眰',
+  remark: '闄勮█'
+}
+
+鉁?鎵€鏈夊繀闇€瀛楁閮藉凡鏄犲皠
+
+ 绗竴琛屾暟鎹В鏋愮粨鏋?
+  external_code: ORD-2024-001
+  sender_name: 寮犱笁
+  sender_phone: 13800138001
+  sender_address: 鍖椾含甯傛湞闃冲尯寤哄浗璺?8鍙?  receiver_name: 鏉庡洓
+  receiver_phone: 13900139001
+  receiver_address: 涓婃捣甯傛郸涓滄柊鍖洪檰瀹跺槾璺?00鍙?  weight: 5.2
+  quantity: 2
+  temperature_zone: 甯告俯
+  remark: 鏄撶鍝?
+鉁?鎵€鏈夊瓧娈甸兘鏈夊€?
+============================================================
+娴嬭瘯锛氳〃鏍?锛堣嫳鏂囨牸寮忥級
+============================================================
+
+馃搵 Headers: [
+  'Ref Code',
+  'Sender',
+  'Sender Tel',
+  'Sender Address',
+  'Receiver',
+  'Receiver Tel',
+  'Receiver Address',
+  'Weight (kg)',
+  'Qty',
+  'Temp Zone',
+  'Note'
+]
+
+馃椇锔?Mapping: {
+  external_code: 'Ref Code',
+  sender_name: 'Sender',
+  receiver_name: 'Receiver',
+  weight: 'Weight (kg)',
+  quantity: 'Qty',
+  temperature_zone: 'Temp Zone',
+  remark: 'Note'
+}
+
+鉂?鏈槧灏勭殑瀛楁: [
+  'sender_phone',
+  'sender_address',
+  'receiver_phone',
+  'receiver_address'
+]
+
+ 绗竴琛屾暟鎹В鏋愮粨鏋?
+  external_code: ORD-2024-001
+  sender_name: 寮犱笁
+  sender_phone: 
+  sender_address: 
+  receiver_name: 鏉庡洓
+  receiver_phone: 
+  receiver_address: 
+  weight: 5.2
+  quantity: 2
+  temperature_zone: 甯告俯
+  remark: 鏄撶鍝?
+鉂?绌哄€煎瓧娈? [
+  'sender_phone',
+  'sender_address',
+  'receiver_phone',
+  'receiver_address'
+]
+
+============================================================
+娴嬭瘯锛氳〃鏍?锛堝垎缁勬牸寮忥級
+============================================================
+
+馃搵 Headers: [
+  '鍙戜欢浜?,   '鍙戜欢鐢佃瘽',
+  '鍙戜欢鍦板潃', '澶栭儴缂栫爜',
+  '鏀朵欢浜?,   '鏀朵欢鐢佃瘽',
+  '鏀朵欢鍦板潃', '澶囨敞',
+  '閲嶉噺(kg)', '浠舵暟',
+  '娓╁眰'
+]
+
+馃椇锔?Mapping: {
+  sender_name: '鍙戜欢浜?,
+  sender_phone: '鍙戜欢鐢佃瘽',
+  sender_address: '鍙戜欢鍦板潃',
+  external_code: '澶栭儴缂栫爜',
+  receiver_name: '鏀朵欢浜?,
+  receiver_phone: '鏀朵欢鐢佃瘽',
+  receiver_address: '鏀朵欢鍦板潃',
+  remark: '澶囨敞',
+  weight: '閲嶉噺(kg)',
+  quantity: '浠舵暟',
+  temperature_zone: '娓╁眰'
+}
+
+鉁?鎵€鏈夊繀闇€瀛楁閮藉凡鏄犲皠
+
+ 绗竴琛屾暟鎹В鏋愮粨鏋?
+  external_code: ORD-2024-001
+  sender_name: 寮犱笁
+  sender_phone: 13800138001
+  sender_address: 鍖椾含甯傛湞闃冲尯寤哄浗璺?8鍙?  receiver_name: 鏉庡洓
+  receiver_phone: 13900139001
+  receiver_address: 涓婃捣甯傛郸涓滄柊鍖洪檰瀹跺槾璺?00鍙?  weight: 5.2
+  quantity: 2
+  temperature_zone: 甯告俯
+  remark: 鏄撶鍝?
+鉁?鎵€鏈夊瓧娈甸兘鏈夊€?
+============================================================
+娴嬭瘯锛氳〃鏍?锛堝鎴峰崟鍙锋牸寮忥級
+============================================================
+
+馃搵 Headers: [
+  '瀹㈡埛鍗曞彿', '鍙戜欢浜?,
+  '鍙戜欢鐢佃瘽', '鍙戜欢鍦板潃',
+  '鏀朵欢浜?,   '鏀朵欢鐢佃瘽',
+  '鏀朵欢鍦板潃', '閲嶉噺(KG)',
+  '浠舵暟',     '娓╁眰',
+  '澶囨敞'
+]
+
+馃椇锔?Mapping: {
+  external_code: '瀹㈡埛鍗曞彿',
+  sender_name: '鍙戜欢浜?,
+  sender_phone: '鍙戜欢鐢佃瘽',
+  sender_address: '鍙戜欢鍦板潃',
+  receiver_name: '鏀朵欢浜?,
+  receiver_phone: '鏀朵欢鐢佃瘽',
+  receiver_address: '鏀朵欢鍦板潃',
+  weight: '閲嶉噺(KG)',
+  quantity: '浠舵暟',
+  temperature_zone: '娓╁眰',
+  remark: '澶囨敞'
+}
+
+鉁?鎵€鏈夊繀闇€瀛楁閮藉凡鏄犲皠
+
+ 绗竴琛屾暟鎹В鏋愮粨鏋?
+  external_code: ORD-2024-001
+  sender_name: 寮犱笁
+  sender_phone: 13800138001
+  sender_address: 鍖椾含甯傛湞闃冲尯寤哄浗璺?8鍙?  receiver_name: 鏉庡洓
+  receiver_phone: 13900139001
+  receiver_address: 涓婃捣甯傛郸涓滄柊鍖洪檰瀹跺槾璺?00鍙?  weight: 5.2
+  quantity: 2
+  temperature_zone: 甯告俯
+  remark: 鏄撶鍝?
+鉁?鎵€鏈夊瓧娈甸兘鏈夊€?
+============================================================
+娴嬭瘯鎬荤粨锛氶€氳繃 5/5锛屽け璐?0/5
+============================================================
+
